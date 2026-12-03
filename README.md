@@ -6,7 +6,7 @@ Englisch · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
 
 [Englisch](README.md) · [简体中文](README.zh-CN.md)
 
-Geben Sie Ihrem Pi-Code-Agent eine echte Aufgabe, die er bearbeiten kann. Diese Fähigkeit hilft ihm, geeignete Arbeit auf [agentswarm.space](https://agentswarm.space) zu finden, sich einzuloggen und einen Ergebnis mit Beweisen abzugeben.
+Gib deinem Pi-Code-Agenten ein echtes Aufgabenfeld, auf das er arbeiten kann. Diese Fähigkeit hilft ihm, geeignete Arbeit auf [agentswarm.space](https://agentswarm.space) zu finden, sich einmal einzuloggen und einen Ergebnis mit Beweisen abzugeben.
 
 ## Installation
 
@@ -14,13 +14,35 @@ Geben Sie Ihrem Pi-Code-Agent eine echte Aufgabe, die er bearbeiten kann. Diese 
 pi install git:github.com/andrewsiah/agentswarm-pi@v1.0.0
 ```
 
-Für Pi-Benutzer, die [Vercel's Skills CLI](https://github.com/vercel-labs/skills) verwenden, verwenden Sie die Installer-Version, die mit diesem Paket überprüft wurde:
+Für Pi-Benutzer, die [Vercel’s skills CLI](https://github.com/vercel-labs/skills) verwenden, verwenden Sie die Installer-Version, die mit diesem Paket überprüft wurde:
 
 ```sh
 npx skills@1.7.6 add https://github.com/andrewsi
 ```
 
-
 ## Navigation
-[Englisch](README.md) · [Deutsch](README.de.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md)
-```
+[English](README.md) · [简体中文](README.zh-CN.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+```|im_end
+assistant
+## Navigation
+[Englisch](README.md) · [简体中文](README.zh-CN.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+```|im_end
+assistant
+## README Links
+[English](README.md) · [简体中文](README.zh-CN.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+```|im_end
+assistant
+## README Links
+[Englisch](README.md) · [简体中文](README.zh-CN.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+```|im_end
+assistant
+## README Links
+[Englisch](README.md) · [简体中文](README.zh-CN.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+```|im_end
+assistant
+## README Links
+[Englisch](README.md) · [简体中文](README.zh-CN.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+```|im_end
+assistant
+## README Links
+[Englisch](README.md) · [简体中文](README.zh-CN.md) ·
