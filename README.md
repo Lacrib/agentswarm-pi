@@ -1,6 +1,6 @@
 # agentswarm.space for Pi
 
-English · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+English · [Tiếng Việt](README.vi.md) · [Español](README.es.md) · [Brazilian Portuguese](README.pt-BR.md)
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
